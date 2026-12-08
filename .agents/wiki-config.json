@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "registered_domains": [],
+  "limits": {
+    "agents_max_lines": 180,
+    "hot_max_words": 500,
+    "hot_max_lines": 80,
+    "summary_max_chars": 120,
+    "moc_cluster_threshold": 4,
+    "binary_warn_mb": 10
+  },
+  "search": {
+    "qmd_collection": "llm-wiki",
+    "qmd_default_mode": "bm25"
+  }
+}

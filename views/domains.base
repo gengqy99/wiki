@@ -1,0 +1,109 @@
+# 跨学科领域切片与 MOC 枢纽视图 (Domains & Topic Hubs)
+filters:
+  and:
+    - file.inFolder("wiki")
+    - 'file.ext == "md"'
+    - 'type != null'
+
+formulas:
+  primary_domain: 'if(domains, domains[0], "unassigned")'
+
+properties:
+  note.title:
+    displayName: "标题"
+  note.type:
+    displayName: "类型"
+  note.domains:
+    displayName: "领域"
+  note.summary:
+    displayName: "摘要"
+  note.status:
+    displayName: "状态"
+  note.updated:
+    displayName: "更新日期"
+  formula.primary_domain:
+    displayName: "主领域"
+
+views:
+  - type: table
+    name: "按主领域分组 (By Domain)"
+    groupBy:
+      property: formula.primary_domain
+      direction: ASC
+    sort:
+      - property: updated
+        direction: DESC
+    order:
+      - file.name
+      - title
+      - type
+      - domains
+      - status
+      - summary
+      - updated
+
+  - type: table
+    name: "主题枢纽 MOC (Topic Hubs)"
+    filters:
+      and:
+        - 'type == "moc"'
+    sort:
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - title
+      - domains
+      - summary
+      - updated
+
+  - type: table
+    name: "演化综述 (Syntheses)"
+    filters:
+      and:
+        - 'type == "synthesis"'
+    sort:
+      - property: updated
+        direction: DESC
+    order:
+      - file.name
+      - title
+      - domains
+      - status
+      - summary
+      - updated
+
+  - type: table
+    name: "概念与实体 (Concepts & Entities)"
+    filters:
+      or:
+        - 'type == "concept"'
+        - 'type == "entity"'
+    groupBy:
+      property: type
+      direction: ASC
+    sort:
+      - property: updated
+        direction: DESC
+    order:
+      - file.name
+      - title
+      - domains
+      - status
+      - summary
+      - updated
+
+  - type: table
+    name: "问答与专题产出 (Outputs)"
+    filters:
+      and:
+        - 'type == "output"'
+    sort:
+      - property: created
+        direction: DESC
+    order:
+      - file.name
+      - title
+      - domains
+      - summary
+      - updated

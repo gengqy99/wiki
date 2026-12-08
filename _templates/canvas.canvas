@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "a1b2c3d4e5f60001",
+      "type": "group",
+      "x": -40,
+      "y": -40,
+      "width": 1620,
+      "height": 760,
+      "label": "专题知识白板模板 (Topic Synthesis Canvas)",
+      "color": "5"
+    },
+    {
+      "id": "a1b2c3d4e5f60002",
+      "type": "text",
+      "x": 20,
+      "y": 40,
+      "width": 460,
+      "height": 180,
+      "color": "4",
+      "text": "# 核心问题 (Core Question)\n\n在此用 2-3 句话写明本次分析探讨的核心问题、边界条件与判断标准。"
+    },
+    {
+      "id": "a1b2c3d4e5f60003",
+      "type": "text",
+      "x": 580,
+      "y": 40,
+      "width": 420,
+      "height": 220,
+      "color": "2",
+      "text": "## 视角 / 方案 A\n\n- 核心机制：...\n- 优势与适用边界：...\n- 来源：[[source-a|来源 A]]"
+    },
+    {
+      "id": "a1b2c3d4e5f60004",
+      "type": "text",
+      "x": 580,
+      "y": 340,
+      "width": 420,
+      "height": 220,
+      "color": "6",
+      "text": "## 视角 / 方案 B\n\n- 核心机制：...\n- 优势与适用边界：...\n- 来源：[[source-b|来源 B]]"
+    },
+    {
+      "id": "a1b2c3d4e5f60005",
+      "type": "text",
+      "x": 1080,
+      "y": 190,
+      "width": 450,
+      "height": 240,
+      "color": "3",
+      "text": "## 综合结论 (Synthesis)\n\n提炼跨视角的核心共识、未决冲突与下一步行动建议。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b1c2d3e4f5a60001",
+      "fromNode": "a1b2c3d4e5f60002",
+      "fromSide": "right",
+      "toNode": "a1b2c3d4e5f60003",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "路径 A"
+    },
+    {
+      "id": "b1c2d3e4f5a60002",
+      "fromNode": "a1b2c3d4e5f60002",
+      "fromSide": "right",
+      "toNode": "a1b2c3d4e5f60004",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "路径 B"
+    },
+    {
+      "id": "b1c2d3e4f5a60003",
+      "fromNode": "a1b2c3d4e5f60003",
+      "fromSide": "right",
+      "toNode": "a1b2c3d4e5f60005",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "支撑"
+    },
+    {
+      "id": "b1c2d3e4f5a60004",
+      "fromNode": "a1b2c3d4e5f60004",
+      "fromSide": "right",
+      "toNode": "a1b2c3d4e5f60005",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "对照"
+    }
+  ]
+}
