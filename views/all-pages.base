@@ -1,41 +1,32 @@
-# 全库编译态知识总览仪表盘 (LLM Wiki All Pages)
 filters:
   and:
     - file.inFolder("wiki")
-    - 'file.ext == "md"'
-    - 'type != null'
-
+    - file.ext == "md"
+    - type != null
 formulas:
-  status_badge: 'if(status == "disputed", "⚠️ disputed", if(status == "evergreen", "🌲 evergreen", if(status == "active", "🟢 active", if(status == "seed", "🌱 seed", "🗄️ deprecated"))))'
-  review_flag: 'if(review_needed, "⚑ 待审", "")'
-  source_count: 'if(sources, sources.length, 0)'
-
+  status_badge: if(status == "disputed", "⚠️ disputed", if(status == "evergreen", "🌲 evergreen", if(status == "active", "🟢 active", if(status == "seed", "🌱 seed", "🗄️ deprecated"))))
+  review_flag: if(review_needed, "⚑ 待审", "")
+  source_count: if(sources, sources.length, 0)
 properties:
   note.title:
-    displayName: "标题"
+    displayName: 标题
   note.type:
-    displayName: "原语类型"
+    displayName: 原语类型
   note.summary:
-    displayName: "一句话摘要"
+    displayName: 一句话摘要
   note.domains:
-    displayName: "领域"
+    displayName: 领域
   note.updated:
-    displayName: "更新日期"
+    displayName: 更新日期
   formula.status_badge:
-    displayName: "状态"
+    displayName: 状态
   formula.review_flag:
-    displayName: "审核"
+    displayName: 审核
   formula.source_count:
-    displayName: "引用源数"
-
+    displayName: 引用源数
 views:
   - type: table
-    name: "最近更新 (Recently Updated)"
-    sort:
-      - property: updated
-        direction: DESC
-      - property: file.name
-        direction: ASC
+    name: 最近更新 (Recently Updated)
     order:
       - file.name
       - title
@@ -45,15 +36,16 @@ views:
       - formula.status_badge
       - formula.review_flag
       - updated
-
-  - type: table
-    name: "按认知原语分组 (By Type)"
-    groupBy:
-      property: type
-      direction: ASC
     sort:
       - property: updated
         direction: DESC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 按认知原语分组 (By Type)
+    groupBy:
+      property: type
+      direction: ASC
     order:
       - file.name
       - title
@@ -62,15 +54,17 @@ views:
       - formula.status_badge
       - formula.source_count
       - updated
-
-  - type: cards
-    name: "知识卡片 (Cards)"
     sort:
       - property: updated
         direction: DESC
+  - type: cards
+    name: 知识卡片 (Cards)
     order:
       - title
       - type
       - summary
       - domains
       - formula.status_badge
+    sort:
+      - property: updated
+        direction: DESC

@@ -1,42 +1,35 @@
-# 待审与观点冲突裁决台账 (Review & Contradiction Queue)
 filters:
   and:
     - file.inFolder("wiki")
-    - 'file.ext == "md"'
+    - file.ext == "md"
     - or:
-        - 'review_needed == true'
-        - 'status == "disputed"'
-
+        - review_needed == true
+        - status == "disputed"
 formulas:
-  action_reason: 'if(status == "disputed" && review_needed, "⚠️ 冲突待裁决", if(status == "disputed", "⚠️ 观点冲突", "⚑ 待人工审阅"))'
-
+  action_reason: if(status == "disputed" && review_needed, "⚠️ 冲突待裁决", if(status == "disputed", "⚠️ 观点冲突", "⚑ 待人工审阅"))
 properties:
   note.title:
-    displayName: "标题"
+    displayName: 标题
   note.type:
-    displayName: "类型"
+    displayName: 类型
   note.summary:
-    displayName: "摘要"
+    displayName: 摘要
   note.domains:
-    displayName: "领域"
+    displayName: 领域
   note.status:
-    displayName: "状态"
+    displayName: 状态
   note.sources:
-    displayName: "关联来源"
+    displayName: 关联来源
   note.updated:
-    displayName: "更新日期"
+    displayName: 更新日期
   formula.action_reason:
-    displayName: "待办原因"
-
+    displayName: 待办原因
 views:
   - type: table
-    name: "全部待处理 (All Actionable)"
+    name: 全部待处理 (All Actionable)
     groupBy:
       property: status
       direction: ASC
-    sort:
-      - property: updated
-        direction: DESC
     order:
       - file.name
       - title
@@ -45,15 +38,14 @@ views:
       - domains
       - summary
       - updated
-
-  - type: table
-    name: "观点冲突 (Disputed)"
-    filters:
-      and:
-        - 'status == "disputed"'
     sort:
       - property: updated
         direction: DESC
+  - type: table
+    name: 观点冲突 (Disputed)
+    filters:
+      and:
+        - status == "disputed"
     order:
       - file.name
       - title
@@ -61,15 +53,14 @@ views:
       - sources
       - summary
       - updated
-
-  - type: table
-    name: "待人工审阅 (Review Needed)"
-    filters:
-      and:
-        - 'review_needed == true'
     sort:
       - property: updated
         direction: DESC
+  - type: table
+    name: 待人工审阅 (Review Needed)
+    filters:
+      and:
+        - review_needed == true
     order:
       - file.name
       - title
@@ -77,3 +68,6 @@ views:
       - status
       - summary
       - updated
+    sort:
+      - property: updated
+        direction: DESC

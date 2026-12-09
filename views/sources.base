@@ -1,41 +1,32 @@
-# 原始资料精读与溯源台账 (Sources Provenance Ledger)
 filters:
   and:
     - file.inFolder("wiki/sources")
-    - 'file.ext == "md"'
-    - 'type == "source"'
-
+    - file.ext == "md"
+    - type == "source"
 formulas:
-  sha_short: 'if(raw_sha256, raw_sha256.slice(0, 12), "")'
-
+  sha_short: if(raw_sha256, raw_sha256.slice(0, 12), "")
 properties:
   note.title:
-    displayName: "文献标题"
+    displayName: 文献标题
   note.author:
-    displayName: "作者"
+    displayName: 作者
   note.published:
-    displayName: "发布日期"
+    displayName: 发布日期
   note.domains:
-    displayName: "领域"
+    displayName: 领域
   note.summary:
-    displayName: "核心摘要"
+    displayName: 核心摘要
   note.raw_path:
-    displayName: "封存原件路径"
+    displayName: 封存原件路径
   note.source_url:
-    displayName: "原始链接"
+    displayName: 原始链接
   note.created:
-    displayName: "入库日期"
+    displayName: 入库日期
   formula.sha_short:
-    displayName: "SHA-256 (前12位)"
-
+    displayName: SHA-256 (前12位)
 views:
   - type: table
-    name: "全部文献台账 (All Sources)"
-    sort:
-      - property: created
-        direction: DESC
-      - property: file.name
-        direction: ASC
+    name: 全部文献台账 (All Sources)
     order:
       - file.name
       - title
@@ -46,19 +37,23 @@ views:
       - raw_path
       - formula.sha_short
       - created
-
-  - type: table
-    name: "网页来源清单 (Web Sources)"
-    filters:
-      and:
-        - 'source_url != ""'
-        - 'source_url != null'
     sort:
       - property: created
         direction: DESC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 网页来源清单 (Web Sources)
+    filters:
+      and:
+        - source_url != ""
+        - source_url != null
     order:
       - file.name
       - title
       - source_url
       - domains
       - created
+    sort:
+      - property: created
+        direction: DESC
