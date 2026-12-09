@@ -5,7 +5,7 @@
 
 ## 当前版图状态
 
-- **阶段**：Stage 4 混合检索与全套工作台就绪，待投入首批原始资料。
+- **阶段**：首批奠基资料已入库编译（8 篇编译态页面），已激活 `knowledge-management` 与 `ai-agents` 领域，全套校验与工作台正常运行。
 - **核心导航入口**：
   - 全量分类目录：[[index|全局目录 (Index)]]
   - 近期焦点热记忆：[[hot|热记忆缓存 (Hot Context)]]
@@ -20,7 +20,8 @@
 
 ## 领域与主题枢纽 (Domains & MOCs)
 
-*暂无已激活领域。随首批原始资料入库并形成主题簇（同簇 ≥4 页）后，在此汇总各领域主线与对应 MOC 入口。*
+- **`knowledge-management`（知识管理与个人维基）**：主入口 [[knowledge-management|知识管理与个人维基]] — 围绕 [[llm-wiki|LLM Wiki 范式]]、[[retrieval-augmented-generation|检索增强生成 (RAG)]] 对照、[[memex|Memex 联想记忆库]] 思想源流以及 [[obsidian|Obsidian]] / [[qmd|qmd]] 工具栈构建个人知识库工程体系。
+- **`ai-agents`（AI 智能体与 LLM 工作流）**：已登记并处于种子培育阶段（3 页：[[llm-wiki|LLM Wiki 范式]]、[[retrieval-augmented-generation|检索增强生成 (RAG)]]、[[andrej-karpathy|Andrej Karpathy]]），待满 4 页后建立对应 MOC。
 
 ## 跨领域演化主线 (Evolving Theses)
 

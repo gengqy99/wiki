@@ -1,6 +1,9 @@
 {
   "schema_version": 1,
-  "registered_domains": [],
+  "registered_domains": [
+    "ai-agents",
+    "knowledge-management"
+  ],
   "limits": {
     "agents_max_lines": 180,
     "hot_max_words": 500,

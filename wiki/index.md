@@ -2,22 +2,24 @@
 
 # 知识库全局目录 (Wiki Index)
 
-> [!info] 由 `python3 scripts/wiki.py index` 依据各页面 Frontmatter 100% 确定性编译生成。当前共收录 **0** 篇编译态页面。
+> [!info] 由 `python3 scripts/wiki.py index` 依据各页面 Frontmatter 100% 确定性编译生成。当前共收录 **8** 篇编译态页面。
 
 ## 分类统计 (Summary)
 
 | 类别 | 目录 | 页面数 |
 | :--- | :--- | ---: |
-| 主题枢纽 (Topics / MOCs) | `wiki/topics/` | 0 |
+| 主题枢纽 (Topics / MOCs) | `wiki/topics/` | 1 |
 | 专题综述 (Syntheses) | `wiki/syntheses/` | 0 |
-| 核心概念 (Concepts) | `wiki/concepts/` | 0 |
-| 关键实体 (Entities) | `wiki/entities/` | 0 |
-| 原始资料摘要 (Sources) | `wiki/sources/` | 0 |
+| 核心概念 (Concepts) | `wiki/concepts/` | 3 |
+| 关键实体 (Entities) | `wiki/entities/` | 3 |
+| 原始资料摘要 (Sources) | `wiki/sources/` | 1 |
 | 问答与专题产出 (Outputs) | `wiki/outputs/` | 0 |
 
 ## 主题枢纽 (Topics / MOCs)
 
-*暂无页面。*
+| 页面 | 一句话摘要 | 领域 | 状态 | 更新日期 |
+| :--- | :--- | :--- | :--- | :--- |
+| [[knowledge-management\|知识管理与个人维基]] | 个人知识管理与 AI 驱动维基构建的主题枢纽，涵盖 LLM Wiki 范式、RAG 对照、Memex 思想源流以及 Obsidian 与 qmd 工具栈。 | `knowledge-management` | `active` | `2026-12-09` |
 
 ## 专题综述 (Syntheses)
 
@@ -25,15 +27,25 @@
 
 ## 核心概念 (Concepts)
 
-*暂无页面。*
+| 页面 | 一句话摘要 | 领域 | 状态 | 更新日期 |
+| :--- | :--- | :--- | :--- | :--- |
+| [[llm-wiki\|LLM Wiki 范式]] | 以大语言模型持续编译和维护的持久化互链 Markdown 知识库范式，采用三层架构与 Ingest/Query/Lint 闭环，实现跨资料的知识复利。 | `knowledge-management`, `ai-agents` | `active` | `2026-12-09` |
+| [[memex\|Memex 联想记忆库]] | Vannevar Bush 于 1945 年提出的私人策展知识存储构想，强调文档间的联想轨迹与文档本身同等重要，被视为 LLM Wiki 范式的思想源流。 | `knowledge-management` | `seed` | `2026-12-09` |
+| [[retrieval-augmented-generation\|检索增强生成 (RAG)]] | 在查询时从原始文档集合中动态检索相关文本切片并交由大语言模型生成回答的范式，擅长即席检索但在长期个人知识累积上缺乏持久化编译。 | `ai-agents`, `knowledge-management` | `seed` | `2026-12-09` |
 
 ## 关键实体 (Entities)
 
-*暂无页面。*
+| 页面 | 一句话摘要 | 领域 | 状态 | 更新日期 |
+| :--- | :--- | :--- | :--- | :--- |
+| [[andrej-karpathy\|Andrej Karpathy]] | AI 研究者与实践者，提出 LLM Wiki 个人知识库构建范式，倡导以 LLM Agent 持续编译并维护持久化互链 Markdown 知识库。 | `ai-agents` | `seed` | `2026-12-09` |
+| [[obsidian\|Obsidian]] | 本地优先的 Markdown 知识库与双链笔记工具，在 LLM Wiki 范式中承担知识库的 IDE 角色，提供图谱视图、剪藏、本地附件与插件生态。 | `knowledge-management` | `seed` | `2026-12-09` |
+| [[qmd\|qmd]] | 面向 Markdown 文件的端侧本地搜索引擎，支持 BM25 与向量混合检索及 LLM 重排，提供 CLI 与 MCP 接口以支撑大规模 LLM Wiki 检索。 | `knowledge-management` | `seed` | `2026-12-09` |
 
 ## 原始资料摘要 (Sources)
 
-*暂无页面。*
+| 页面 | 一句话摘要 | 领域 | 状态 | 更新日期 |
+| :--- | :--- | :--- | :--- | :--- |
+| [[karpathy-llm-wiki\|LLM Wiki：基于大语言模型的个人知识库范式]] | Andrej Karpathy 提出的 LLM Wiki 理念文档，阐述以大语言模型持续编译和维护持久化 Markdown 知识库以替代纯 RAG 的三层架构与三类核心操作。 | `knowledge-management`, `ai-agents` | `active` | `2026-12-09` |
 
 ## 问答与专题产出 (Outputs)
 
