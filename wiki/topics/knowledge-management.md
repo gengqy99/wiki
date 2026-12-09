@@ -46,6 +46,10 @@ tags:
 - [[obsidian|Obsidian]] — 承担知识库 IDE 角色的本地 Markdown 工具与插件生态
 - [[qmd|qmd]] — 支持 BM25/向量混合检索与 MCP 的本地 Markdown 搜索引擎
 
+## 专题沉淀与产出 (Outputs)
+
+- [[llm-wiki-core-philosophy|LLM Wiki 的核心思想与哲学]] — 提炼 LLM Wiki 五大哲学支柱，并辨析摄入复利与探索复利、角色分工与契约治理的边界
+
 ## 基础文献 (Sources)
 
 - [[karpathy-llm-wiki|LLM Wiki：基于大语言模型的个人知识库范式]] — Andrej Karpathy 原始理念文档精读与核心论断提取

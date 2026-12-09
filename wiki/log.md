@@ -9,3 +9,7 @@
 ## [2026-12-09 09:34] ingest | LLM Wiki：基于大语言模型的个人知识库范式
 - 摘要：封存并编译 Karpathy LLM Wiki 理念文档，新建文献摘要、3 篇核心概念、3 篇实体页与 knowledge-management 主题枢纽 MOC，登记 knowledge-management 与 ai-agents 领域。
 - 涉及文件：`wiki/sources/karpathy-llm-wiki.md`, `wiki/concepts/llm-wiki.md`, `wiki/concepts/retrieval-augmented-generation.md`, `wiki/concepts/memex.md`, `wiki/entities/andrej-karpathy.md`, `wiki/entities/obsidian.md`, `wiki/entities/qmd.md`, `wiki/topics/knowledge-management.md`, `wiki/hot.md`, `wiki/overview.md`, `.agents/wiki-config.json`
+
+## [2026-12-09 10:13] promote | LLM Wiki 的核心思想与哲学
+- 摘要：归档 LLM Wiki 五大核心哲学支柱及摄入复利/探索回流、人机分工/契约治理边界辨析，并挂接至知识管理主题枢纽。
+- 涉及文件：`wiki/outputs/llm-wiki-core-philosophy.md`, `wiki/topics/knowledge-management.md`

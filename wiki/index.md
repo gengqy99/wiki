@@ -2,7 +2,7 @@
 
 # 知识库全局目录 (Wiki Index)
 
-> [!info] 由 `python3 scripts/wiki.py index` 依据各页面 Frontmatter 100% 确定性编译生成。当前共收录 **8** 篇编译态页面。
+> [!info] 由 `python3 scripts/wiki.py index` 依据各页面 Frontmatter 100% 确定性编译生成。当前共收录 **9** 篇编译态页面。
 
 ## 分类统计 (Summary)
 
@@ -13,7 +13,7 @@
 | 核心概念 (Concepts) | `wiki/concepts/` | 3 |
 | 关键实体 (Entities) | `wiki/entities/` | 3 |
 | 原始资料摘要 (Sources) | `wiki/sources/` | 1 |
-| 问答与专题产出 (Outputs) | `wiki/outputs/` | 0 |
+| 问答与专题产出 (Outputs) | `wiki/outputs/` | 1 |
 
 ## 主题枢纽 (Topics / MOCs)
 
@@ -49,4 +49,6 @@
 
 ## 问答与专题产出 (Outputs)
 
-*暂无页面。*
+| 页面 | 一句话摘要 | 领域 | 状态 | 更新日期 |
+| :--- | :--- | :--- | :--- | :--- |
+| [[llm-wiki-core-philosophy\|LLM Wiki 的核心思想与哲学]] | 提炼 LLM Wiki 范式的五大核心哲学支柱（预编译复利、近零维护、人机分工、探索回流与契约治理），并厘清摄入复利与探索复利、角色分工与治理架构之间的边界。 | `knowledge-management`, `ai-agents` | `active` | `2026-12-09` |
